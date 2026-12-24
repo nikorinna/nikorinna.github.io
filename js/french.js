@@ -58,7 +58,7 @@
   function light() {
     var part = done / list[turn][2].length;
     scene.style.setProperty("--glow", 0.08 + part * 0.5);
-    var pose = part === 1 ? 3 : Math.min(done, 2);
+    var pose = Math.round(part * 4);
     [].forEach.call(poses, function (p, i) {
       p.classList.toggle("on", i === pose);
     });

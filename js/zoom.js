@@ -1,10 +1,9 @@
 // Any photo or project opens larger. Arrows move through its group.
 (function () {
   if (!window.HTMLDialogElement) return;
-  var groups =
-    ".pf-stack-7 article, .pf-grid-11, .pf-grid-12, .pf-row-21, .pf-grid-4, .pf-stack-3, .pf-section-8";
+  var groups = ".pf-grid-11, .pf-grid-12";
   var photos = document.querySelectorAll(
-    ".shot img, .shelf-guide img, .story-card, .panel-photo, .pf-image-32",
+    ".pf-grid-11 .shot img, .pf-grid-12 .shot img",
   );
   var box = document.createElement("dialog");
   box.className = "zoom";

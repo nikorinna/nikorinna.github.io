@@ -59,9 +59,9 @@
                   >
                 </div>
                 <img
-                  alt="Lueur, a small moth, waving hello with a glowing lantern in her other hand"
+                  alt="Lueur, a small moth in a purple cape, holding a lantern"
                   class="pf-image-30"
-                  src="images/lueur-welcome.png"
+                  src="images/lueur.png"
                 />
               </div>
             </div>
@@ -264,6 +264,11 @@
                   class="night-pose"
                   data-pose
                   src="images/lueur-pose-4.png"
+                /><img
+                  alt=""
+                  class="night-pose"
+                  data-pose
+                  src="images/lueur-pose-5.png"
                 />
               </div>
             </div>
@@ -445,36 +450,56 @@
           </div>
           <div class="lueur-steps">
             <div>
-              <img
-                loading="lazy"
-                alt="Lueur writing on a laptop, lantern off"
-                class="pf-image-33"
-                src="images/lueur-start.png"
-              />
+              <button
+                type="button"
+                class="hello"
+                aria-label="Lueur says: On commence ?"
+              >
+                <img
+                  loading="lazy"
+                  alt="Lueur writing on a laptop, lantern off"
+                  class="pf-image-33"
+                  src="images/lueur-start.png"
+                /><span lang="fr" aria-hidden="true">On commence ?</span>
+              </button>
               <p class="pf-text-22">
                 <strong class="pf-text-13">Start.</strong> Some evenings I have
                 time for one task, others for a full timed session.
               </p>
             </div>
             <div>
-              <img
-                loading="lazy"
-                alt="Lueur reading a corrected page by lantern light"
-                class="pf-image-33"
-                src="images/lueur-revise.png"
-              />
+              <button
+                type="button"
+                class="hello"
+                aria-label="Lueur says: On corrige ensemble ?"
+              >
+                <img
+                  loading="lazy"
+                  alt="Lueur reading a corrected page by lantern light"
+                  class="pf-image-33"
+                  src="images/lueur-revise.png"
+                /><span lang="fr" aria-hidden="true"
+                  >On corrige ensemble ?</span
+                >
+              </button>
               <p class="pf-text-22">
                 <strong class="pf-text-13">Revise.</strong> Optional AI feedback
                 gives me a starting point for a second draft.
               </p>
             </div>
             <div>
-              <img
-                loading="lazy"
-                alt="Lueur smiling and raising a bright lantern"
-                class="pf-image-33"
-                src="images/lueur-return.png"
-              />
+              <button
+                type="button"
+                class="hello"
+                aria-label="Lueur says: Bravo ! À demain !"
+              >
+                <img
+                  loading="lazy"
+                  alt="Lueur smiling and raising a bright lantern"
+                  class="pf-image-33"
+                  src="images/lueur-return.png"
+                /><span lang="fr" aria-hidden="true">Bravo ! À demain !</span>
+              </button>
               <p class="pf-text-22">
                 <strong class="pf-text-13">Return.</strong> The report is saved,
                 so I can pick it up the next evening.
@@ -561,9 +586,9 @@
             </div>
             <img
               loading="lazy"
-              alt="Lueur smiling, her lantern held high"
+              alt="Lueur, a small moth holding a lantern"
               class="pf-image-35 lueur-foot"
-              src="images/lueur-pose-4.png"
+              src="images/lueur-animated.gif"
             />
           </div>
           <div class="foot">
@@ -572,7 +597,8 @@
               ><a href="french.html" aria-current="page">French</a
               ><a href="visual-work.html">Visual work</a>
             </nav>
-            <a class="foot-next" href="visual-work.html"
+            <a class="to-top" href="#top">Back to top ↑</a
+            ><a class="foot-next" href="visual-work.html"
               >Next: Visual work &rarr;</a
             >
           </div>
@@ -581,6 +607,5 @@
     </div>
     <script src="js/french.js"></script>
     <script src="js/motion.js"></script>
-    <script src="js/zoom.js"></script>
   </body>
 </html>
