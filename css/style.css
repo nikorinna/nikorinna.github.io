@@ -2496,29 +2496,34 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-/* Home: logo with the three small characters below it */
+/* Home: logo */
 .hero-art {
-  width: 320px;
+  width: 340px;
   max-width: 100%;
-  margin: 0 auto;
+  margin: 0 0 0 auto;
 }
 .hero-logo {
   display: block;
-  width: 260px;
+  width: 100%;
   margin: 0 auto;
-  border-radius: 36px;
+  border-radius: 44px;
 }
-.hero-friends {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  gap: 26px;
-  margin-top: 22px;
+
+/* About: the lesson each chapter left */
+.pf-block-13 .kept,
+.kept {
+  margin: 20px 0 0;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background-color: #efe6fc;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #1e1340;
 }
-.hero-friends img {
-  height: 78px;
-  width: auto;
-}
-.hero-friends img:last-child {
-  height: 58px;
+
+@media (max-width: 767px) {
+  .hero-art {
+    width: 240px;
+    margin: 0 auto;
+  }
 }
