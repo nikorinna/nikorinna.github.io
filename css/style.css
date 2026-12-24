@@ -222,40 +222,6 @@ blockquote {
   padding-left: 14px;
 }
 
-.pf-block-3 {
-  flex-grow: 0;
-  flex-shrink: 0;
-  flex-basis: auto;
-  position: relative;
-  width: 360px;
-  max-width: 100%;
-  margin-top: 0px;
-  margin-right: auto;
-  margin-bottom: 0px;
-  margin-left: auto;
-}
-
-.pf-image-2 {
-  max-width: 86%;
-  display: block;
-  width: 306px;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-top-left-radius: 40px;
-  border-top-right-radius: 40px;
-  border-bottom-right-radius: 40px;
-  border-bottom-left-radius: 40px;
-  margin-left: auto;
-}
-
-.pf-image-3 {
-  max-width: 100%;
-  width: 128px;
-  position: absolute;
-  left: -20px;
-  bottom: -24px;
-}
-
 .pf-shape-1 {
   display: block;
   width: 100%;
@@ -1607,7 +1573,7 @@ blockquote {
 }
 
 .pf-image-30 {
-  max-width: 86%;
+  max-width: 220px;
   display: block;
   width: 330px;
   margin-top: 18px;
@@ -2528,4 +2494,31 @@ a:focus-visible,
 button:focus-visible {
   outline: 3px solid #5b2a86;
   outline-offset: 3px;
+}
+
+/* Home: logo with the three small characters below it */
+.hero-art {
+  width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+.hero-logo {
+  display: block;
+  width: 260px;
+  margin: 0 auto;
+  border-radius: 36px;
+}
+.hero-friends {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 26px;
+  margin-top: 22px;
+}
+.hero-friends img {
+  height: 78px;
+  width: auto;
+}
+.hero-friends img:last-child {
+  height: 58px;
 }
