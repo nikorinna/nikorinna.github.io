@@ -2509,16 +2509,32 @@ button:focus-visible {
   border-radius: 44px;
 }
 
-/* About: the lesson each chapter left */
-.pf-block-13 .kept,
-.kept {
-  margin: 20px 0 0;
-  padding: 14px 18px;
+/* About: story images */
+.story-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.story-green,
+.story-blue {
+  padding: 24px;
+  object-fit: contain;
+}
+.story-green {
+  background-color: #dcefe3;
+}
+.story-blue {
+  background-color: #e1eeff;
+}
+.story-card {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 50% 80%;
   border-radius: 10px;
-  background-color: #efe6fc;
-  font-size: 18px;
-  line-height: 1.5;
-  color: #1e1340;
 }
 
 @media (max-width: 767px) {
