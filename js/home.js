@@ -19,7 +19,22 @@
   var R = q("[data-row]"),
     F = q("[data-filter]"),
     H = q("[data-habit]");
+  // On phones the preview opens right below the project that was tapped.
+  var stage = d.querySelector(".pf-stage"),
+    layout = d.querySelector(".pf-row-7"),
+    phone = matchMedia("(max-width: 767px)"),
+    current = R[0];
+  function place() {
+    if (phone.matches) {
+      var top = current.getBoundingClientRect().top;
+      current.after(stage);
+      scrollBy(0, current.getBoundingClientRect().top - top);
+    } else layout.appendChild(stage);
+  }
+  phone.addEventListener("change", place);
   function pick(r) {
+    current = r;
+    place();
     R.forEach(function (x) {
       var s = x === r;
       x.style.backgroundColor = s ? x.dataset.tint : "#FFFFFF";
@@ -34,10 +49,10 @@
       pick(r);
     });
     r.addEventListener("mouseenter", function () {
-      pick(r);
+      if (!phone.matches) pick(r);
     });
     r.addEventListener("focus", function () {
-      pick(r);
+      if (!phone.matches) pick(r);
     });
   });
   function paint(e, s, c) {
@@ -81,4 +96,5 @@
       q("[data-count]")[0].textContent = T[n];
     });
   });
+  place();
 })();

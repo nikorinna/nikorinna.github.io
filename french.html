@@ -48,6 +48,7 @@
                   all around a full-time job. These are the methods, guides and
                   tools I created along the way.
                 </p>
+                <a class="pf-button-8" href="#practice">Light a lantern</a>
               </div>
               <div class="pf-stack-9">
                 <div class="pf-card-3">
@@ -80,7 +81,7 @@
         <section class="pf-section-7">
           <h2 class="pf-heading-2">My method, one light at a time</h2>
           <div class="pf-grid-7">
-            <article class="pf-block-17">
+            <article class="pf-block-17" data-method>
               <svg
                 aria-hidden="true"
                 class="pf-shape-6"
@@ -115,7 +116,7 @@
                 </p>
               </div>
             </article>
-            <article class="pf-block-18">
+            <article class="pf-block-18" data-method>
               <svg
                 aria-hidden="true"
                 class="pf-shape-6"
@@ -149,7 +150,7 @@
                 </p>
               </div>
             </article>
-            <article class="pf-block-17">
+            <article class="pf-block-17" data-method>
               <svg
                 aria-hidden="true"
                 class="pf-shape-6"
@@ -184,7 +185,7 @@
                 </p>
               </div>
             </article>
-            <article class="pf-block-18">
+            <article class="pf-block-18" data-method>
               <svg
                 aria-hidden="true"
                 class="pf-shape-6"
@@ -229,6 +230,56 @@
         >
           <path
             d="M0 40C240 96 460 92 700 50S1120 14 1280 60V121H0Z"
+            fill="#241447"
+          ></path>
+        </svg>
+        <section class="night" id="practice">
+          <div class="night-inner">
+            <h2>Light the way with a sentence</h2>
+            <p class="night-intro">
+              Four sentences, one for each step of my method. Choose the words
+              in order: each correct one lights a lantern for Lueur, and each
+              finished sentence lights a step above.
+            </p>
+            <div class="night-scene" data-scene>
+              <div class="lanterns" data-lanterns aria-hidden="true"></div>
+              <div class="night-lueurs">
+                <img
+                  alt="Lueur, the small moth, holding her lantern"
+                  class="night-lueur"
+                  src="images/lueur.png"
+                /><img
+                  alt=""
+                  class="night-happy"
+                  src="images/lueur-happy.png"
+                />
+              </div>
+            </div>
+            <p class="night-step" data-step></p>
+            <p class="night-goal">In French: <strong data-goal></strong></p>
+            <p class="night-answer" data-answer lang="fr" aria-live="polite">
+              &hellip;
+            </p>
+            <div class="night-words" data-words lang="fr"></div>
+            <p class="night-message" data-message role="status">
+              Which word comes first?
+            </p>
+            <button class="night-listen" data-listen type="button" lang="fr">
+              Écouter
+            </button>
+            <button class="night-next" data-next-sentence type="button">
+              Next sentence
+            </button>
+          </div>
+        </section>
+        <svg
+          aria-hidden="true"
+          class="pf-shape-1 wave-night"
+          preserveaspectratio="none"
+          viewbox="0 0 1280 120"
+        >
+          <path
+            d="M0 40C240 96 460 92 700 50S1120 14 1280 60V121H0Z"
             fill="#EFE6FC"
           ></path>
         </svg>
@@ -237,19 +288,19 @@
             <h2 class="pf-heading-2">Study guides I designed</h2>
             <p class="pf-text-20">
               Teaching showed me that one format never works for everything.
-              Grammar needed pictures. Speaking needed less stress. Writing
+              Grammar needed pictures. Speaking needed confidence. Writing
               needed a method. So each guide looks different, because each one
               solves a different problem.
             </p>
             <div class="pf-row-21">
-              <figure class="pf-block-20">
+              <figure class="pf-block-20 shelf-guide">
                 <img
                   alt="Cover: Le subjonctif et le conditionnel"
                   class="pf-image-31"
                   src="images/guide-subjonctif.jpg"
                 />
               </figure>
-              <figure class="pf-block-21">
+              <figure class="pf-block-21 shelf-guide">
                 <img
                   loading="lazy"
                   alt="Cover: Guide Lapin et Loutre"
@@ -257,7 +308,7 @@
                   src="images/guide-lapin-loutre.jpg"
                 />
               </figure>
-              <figure class="pf-block-22">
+              <figure class="pf-block-22 shelf-guide">
                 <img
                   loading="lazy"
                   alt="Cover: TCF Writing Studio"
@@ -265,7 +316,7 @@
                   src="images/guide-writing-studio.jpg"
                 />
               </figure>
-              <figure class="pf-block-23">
+              <figure class="pf-block-23 shelf-guide">
                 <img
                   loading="lazy"
                   alt="Cover: Les achats en ligne"
@@ -273,7 +324,7 @@
                   src="images/guide-achats-en-ligne.jpg"
                 />
               </figure>
-              <figure class="pf-block-24">
+              <figure class="pf-block-24 shelf-guide">
                 <img
                   loading="lazy"
                   alt="Cover: Tâche 1"
@@ -294,7 +345,7 @@
               <div>
                 <strong lang="fr">Guide Lapin et Loutre</strong><br /><span
                   class="pf-text-14"
-                  >Speaking with less stress</span
+                  >Speaking with confidence</span
                 >
               </div>
               <div>
@@ -306,7 +357,7 @@
               <div>
                 <strong lang="fr">Les achats en ligne</strong><br /><span
                   class="pf-text-14"
-                  >One topic on a single page</span
+                  >One of several one-page topic sheets</span
                 >
               </div>
               <div>
@@ -363,7 +414,7 @@
               </p>
             </div>
           </div>
-          <div class="pf-grid-9">
+          <div class="lueur-steps">
             <div>
               <img
                 loading="lazy"
@@ -457,98 +508,23 @@
         >
           <path
             d="M0 40C240 96 460 92 700 50S1120 14 1280 60V121H0Z"
-            fill="#E1EEFF"
-          ></path>
-        </svg>
-        <section class="pf-section-1" id="practice">
-          <div class="pf-row-24">
-            <div class="pf-block-13">
-              <h2 class="pf-heading-2">Your turn: build the sentence</h2>
-              <p class="pf-text-23">
-                Every exercise starts with something I found difficult. I use
-                what I know as a teacher to break it into steps, AI to build it,
-                and I'm always the first student to test it.
-              </p>
-              <a class="pf-button-8" href="index.html">See other projects</a>
-            </div>
-            <div class="pf-card-14">
-              <p class="pf-text-24">
-                Tap the words in order: “I learn better in small steps.”
-              </p>
-              <div
-                aria-live="polite"
-                class="pf-display-6"
-                data-answer="1"
-                lang="fr"
-              >
-                …
-              </div>
-              <div class="pf-row-25" lang="fr">
-                <a
-                  class="pf-button-9"
-                  href="#practice"
-                  data-word="0"
-                  role="button"
-                  >par petites</a
-                ><a
-                  class="pf-button-9"
-                  href="#practice"
-                  data-word="1"
-                  role="button"
-                  >mieux</a
-                ><a
-                  class="pf-button-9"
-                  href="#practice"
-                  data-word="2"
-                  role="button"
-                  >étapes</a
-                ><a
-                  class="pf-button-9"
-                  href="#practice"
-                  data-word="3"
-                  role="button"
-                  >J’apprends</a
-                >
-              </div>
-              <div class="pf-row-26">
-                <div class="pf-block-28" data-message="1" role="status">
-                  Your turn
-                </div>
-                <a
-                  class="pf-button-10"
-                  data-reset="1"
-                  href="#practice"
-                  role="button"
-                  >Start again</a
-                >
-              </div>
-            </div>
-          </div>
-        </section>
-        <svg
-          aria-hidden="true"
-          class="pf-shape-1"
-          preserveaspectratio="none"
-          viewbox="0 0 1280 120"
-        >
-          <path
-            d="M0 40C240 96 460 92 700 50S1120 14 1280 60V121H0Z"
             fill="#D9CCF4"
           ></path>
         </svg>
+
         <footer class="pf-section-4" id="contact">
           <div class="pf-row-13">
             <div class="pf-block-10">
               <h2 class="pf-heading-2">Always curious. Always building.</h2>
               <p class="pf-text-6">
                 Is there a task that keeps repeating, or an idea that is hard to
-                explain? Tell me about it. Or just say hi, I'd like that too.
+                explain? Send me an invitation on LinkedIn with a short note.
               </p>
               <div class="pf-row-14">
                 <a
                   class="pf-button-1"
                   href="https://www.linkedin.com/in/nicolevenegasp/"
-                  >Message me on LinkedIn</a
+                  >Connect on LinkedIn</a
                 ><a class="pf-link-5" href="https://github.com/nikorinna"
                   >GitHub</a
                 >
@@ -561,9 +537,20 @@
               src="images/lueur-animated.gif"
             />
           </div>
+          <div class="foot">
+            <nav aria-label="Pages">
+              <a href="index.html">Projects</a><a href="about.html">About me</a
+              ><a href="french.html" aria-current="page">French</a
+              ><a href="visual-work.html">Visual work</a>
+            </nav>
+            <a class="foot-next" href="visual-work.html"
+              >Next: Visual work &rarr;</a
+            >
+          </div>
         </footer>
       </div>
     </div>
     <script src="js/french.js"></script>
+    <script src="js/motion.js"></script>
   </body>
 </html>
