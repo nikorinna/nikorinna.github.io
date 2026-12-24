@@ -5,9 +5,7 @@
     matchMedia("(prefers-reduced-motion: reduce)").matches
   )
     return;
-  var photos = document.querySelectorAll(
-    ".pf-stack-7 .story-image, .shot, .shelf-guide, .pf-grid-11 > figure",
-  );
+  var photos = document.querySelectorAll(".shot, .shelf-guide");
   var seen = new IntersectionObserver(
     function (entries) {
       entries.forEach(function (e) {

@@ -2642,9 +2642,9 @@ button:focus-visible {
   gap: 16px;
 }
 .lueur-steps img {
-  flex: 0 0 130px;
-  width: 130px;
-  height: 110px;
+  flex: 0 0 156px;
+  width: 156px;
+  height: 132px;
   object-fit: cover;
   border-radius: 10px;
 }
@@ -2992,13 +2992,17 @@ button:focus-visible {
 /* French: Lueur celebrates each finished sentence */
 .night-lueurs {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 236px;
 }
 .night-happy {
   position: absolute;
   left: 50%;
   bottom: 0;
-  width: 290px;
-  max-width: 100%;
+  height: 232px;
+  width: auto;
   opacity: 0;
   transform: translateX(-50%) scale(0.92);
   transition:
@@ -3018,4 +3022,86 @@ button:focus-visible {
   .night-happy {
     transition: none;
   }
+}
+
+.pf-card-2 .story-card {
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+/* Lueur looks towards the page and breathes */
+.pf-image-30 {
+  scale: -1 1;
+  animation: lueur-float 3.6s ease-in-out infinite;
+}
+.pf-image-35[src*="lueur"] {
+  scale: -1 1;
+}
+@keyframes lueur-float {
+  0%,
+  100% {
+    transform: none;
+    filter: drop-shadow(0 0 4px rgba(255, 209, 102, 0.3));
+  }
+  50% {
+    transform: translateY(-9px);
+    filter: drop-shadow(0 0 20px rgba(255, 201, 77, 0.85));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-image-30 {
+    animation: none;
+  }
+}
+/* Larger view */
+.can-zoom {
+  cursor: zoom-in;
+}
+.can-zoom:focus-visible {
+  outline: 3px solid #5b2a86;
+  outline-offset: -3px;
+}
+.zoom {
+  width: min(1100px, 94vw);
+  max-width: none;
+  max-height: 96vh;
+  margin: auto;
+  padding: 18px;
+  border: 0;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #1e1340;
+  text-align: center;
+}
+.zoom::backdrop {
+  background: rgba(20, 11, 43, 0.82);
+}
+.zoom > img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(96vh - 170px);
+  margin: 0 auto;
+  border-radius: 10px;
+}
+.zoom > img.pixel {
+  background: #e4dafa;
+  image-rendering: pixelated;
+}
+.zoom p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+.zoom button {
+  min-width: 52px;
+  min-height: 46px;
+  margin: 0 5px;
+  padding: 0 18px;
+  border: 2px solid #1e1340;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e1340;
+  font:
+    700 17px "Nunito Sans",
+    sans-serif;
+  cursor: pointer;
 }
