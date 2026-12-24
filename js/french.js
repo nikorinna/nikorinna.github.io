@@ -45,21 +45,24 @@
   ];
   var steps = document.querySelectorAll("[data-method]"),
     step = $("[data-step]"),
-    listen = $("[data-listen]"),
-    voice = window.speechSynthesis;
+    listen = $("[data-listen]");
   var scene = $("[data-scene]"),
     lanterns = $("[data-lanterns]"),
     goal = $("[data-goal]");
   var answer = $("[data-answer]"),
     message = $("[data-message]"),
     next = $("[data-next-sentence]");
+  var poses = document.querySelectorAll("[data-pose]");
   var turn = 0,
     done = 0;
   function light() {
     var part = done / list[turn][2].length;
     scene.style.setProperty("--glow", 0.08 + part * 0.5);
-    scene.classList.toggle("happy", part === 1);
-    scene.style.setProperty("--moth", 0.55 + part * 0.5);
+    var pose = part === 1 ? 3 : Math.min(done, 2);
+    [].forEach.call(poses, function (p, i) {
+      p.classList.toggle("on", i === pose);
+    });
+    scene.style.setProperty("--moth", 0.7 + part * 0.3);
     [].forEach.call(lanterns.children, function (l, i) {
       l.classList.toggle("on", i < done);
     });
@@ -111,18 +114,23 @@
           : "Bravo ! It is also the motto of FrenchType, the tool I built for writing.";
       if (steps[turn]) steps[turn].classList.add("lit");
       next.textContent = turn < 4 ? "Next sentence" : "Start again";
-      if (voice) listen.classList.add("show");
+      listen.classList.add("show");
       next.classList.add("show");
     } else message.textContent = "Yes! What comes next?";
   }
+  var voice = new Audio();
+  voice.preload = "none";
+  ["play", "ended", "pause"].forEach(function (e) {
+    voice.addEventListener(e, function () {
+      listen.classList.toggle("playing", e === "play");
+    });
+  });
   listen.addEventListener("click", function () {
-    var u = new SpeechSynthesisUtterance(list[turn][2].join(" "));
-    u.lang = "fr-FR";
-    u.rate = 0.85;
-    voice.cancel();
-    voice.speak(u);
+    voice.src = "audio/sentence-" + turn + ".mp3";
+    voice.play();
   });
   next.addEventListener("click", function () {
+    voice.pause();
     turn = (turn + 1) % list.length;
     start();
   });

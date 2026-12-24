@@ -24,17 +24,19 @@
     layout = d.querySelector(".pf-row-7"),
     phone = matchMedia("(max-width: 767px)"),
     current = R[0];
-  function place() {
+  function place(still) {
     if (phone.matches) {
       var top = current.getBoundingClientRect().top;
       current.after(stage);
-      scrollBy(0, current.getBoundingClientRect().top - top);
+      if (!still) scrollBy(0, current.getBoundingClientRect().top - top);
     } else layout.appendChild(stage);
   }
-  phone.addEventListener("change", place);
-  function pick(r) {
+  phone.addEventListener("change", function () {
+    place(true);
+  });
+  function pick(r, still) {
     current = r;
-    place();
+    place(still);
     R.forEach(function (x) {
       var s = x === r;
       x.style.backgroundColor = s ? x.dataset.tint : "#FFFFFF";
@@ -71,7 +73,7 @@
           r.style.display = s ? "flex" : "none";
           return s;
         });
-      pick(v[0]);
+      pick(v[0], true);
     });
   });
   var S = [1, 1, 0],

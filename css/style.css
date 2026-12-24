@@ -2721,13 +2721,6 @@ button:focus-visible {
   border-color: #ffd166;
   box-shadow: 0 0 34px 12px rgba(255, 209, 102, 0.55);
 }
-.night-lueur {
-  display: block;
-  width: 208px;
-  margin: 14px auto 0;
-  filter: brightness(var(--moth, 0.55));
-  transition: filter 0.6s;
-}
 .night-goal {
   margin: 22px 0 0;
   font-size: 18px;
@@ -2992,34 +2985,34 @@ button:focus-visible {
 /* French: Lueur celebrates each finished sentence */
 .night-lueurs {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  height: 236px;
+  height: 260px;
+  margin-top: 10px;
 }
-.night-happy {
+.night-pose {
   position: absolute;
   left: 50%;
   bottom: 0;
-  height: 232px;
-  width: auto;
+  width: 258px;
+  max-width: none;
+  margin-left: -129px;
   opacity: 0;
-  transform: translateX(-50%) scale(0.92);
+  filter: brightness(var(--moth, 0.7));
   transition:
-    opacity 0.4s,
-    transform 0.4s;
+    opacity 0.25s 0.3s,
+    filter 0.6s;
 }
-.happy .night-lueur {
-  opacity: 0;
-}
-.happy .night-happy {
+.night-pose.on {
+  z-index: 1;
   opacity: 1;
-  transform: translateX(-50%);
+  transition:
+    opacity 0.35s,
+    filter 0.6s;
 }
 @media (prefers-reduced-motion: reduce) {
   .shot img,
   .shot-note,
-  .night-happy {
+  .night-pose,
+  .night-pose.on {
     transition: none;
   }
 }
@@ -3031,11 +3024,12 @@ button:focus-visible {
 }
 /* Lueur looks towards the page and breathes */
 .pf-image-30 {
-  scale: -1 1;
   animation: lueur-float 3.6s ease-in-out infinite;
 }
-.pf-image-35[src*="lueur"] {
+.lueur-foot {
+  width: 170px;
   scale: -1 1;
+  animation: lueur-float 3.6s ease-in-out infinite;
 }
 @keyframes lueur-float {
   0%,
@@ -3049,7 +3043,8 @@ button:focus-visible {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pf-image-30 {
+  .pf-image-30,
+  .lueur-foot {
     animation: none;
   }
 }
@@ -3104,4 +3099,30 @@ button:focus-visible {
     700 17px "Nunito Sans",
     sans-serif;
   cursor: pointer;
+}
+
+.night .night-listen.show {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.night-listen.playing .wave {
+  animation: sound 0.8s ease-in-out infinite alternate;
+}
+.night-listen.playing .wave:last-child {
+  animation-delay: 0.25s;
+}
+@keyframes sound {
+  from {
+    opacity: 0.2;
+  }
+}
+.pf-stack-9 .pf-image-30 {
+  margin-top: 44px;
+}
+
+.night .night-listen,
+.night .night-next {
+  margin-top: 14px;
+  vertical-align: middle;
 }
