@@ -2634,7 +2634,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
-  margin-top: 92px;
+  margin-top: 104px;
 }
 .lueur-steps > div {
   display: flex;
@@ -2836,8 +2836,8 @@ button:focus-visible {
   }
   .lueur-steps {
     grid-template-columns: 1fr;
-    gap: 60px;
-    margin-top: 76px;
+    gap: 76px;
+    margin-top: 92px;
   }
   .night h2 {
     font-size: 40px;
@@ -3217,7 +3217,7 @@ button:focus-visible {
 .hello span {
   position: absolute;
   left: 0;
-  bottom: calc(100% + 4px);
+  bottom: calc(100% + 20px);
   z-index: 2;
   padding: 7px 13px;
   border: 3px solid #1e1340;
@@ -3271,5 +3271,47 @@ button:focus-visible {
   .guide img.shown:hover {
     translate: 0 -10px;
     box-shadow: 0 14px 22px rgba(30, 19, 64, 0.28);
+  }
+}
+
+/* My method: each lantern lights up when you reach its card */
+[data-method] > svg {
+  z-index: 1;
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+[data-method] > svg rect:nth-of-type(2) {
+  fill: #efe9f7;
+  transition: fill 0.3s ease;
+}
+[data-method] > div {
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+[data-method]:hover > svg,
+[data-method]:focus-visible > svg {
+  filter: drop-shadow(0 0 14px rgba(255, 201, 64, 1));
+  transform: translateY(-4px);
+}
+[data-method].lit > svg rect:nth-of-type(2),
+[data-method]:hover > svg rect:nth-of-type(2),
+[data-method]:focus-visible > svg rect:nth-of-type(2) {
+  fill: #ffd34d;
+}
+[data-method]:hover > div,
+[data-method]:focus-visible > div {
+  box-shadow: 0 0 0 3px #ffd34d, 0 0 34px 8px rgba(255, 209, 102, 0.65);
+  transform: translateY(-4px);
+}
+[data-method]:focus {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-method] > svg,
+  [data-method] > div {
+    transform: none !important;
+    transition: none;
   }
 }
