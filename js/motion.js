@@ -17,7 +17,8 @@
     { threshold: 0.15 },
   );
   [].forEach.call(photos, function (p) {
-    var place = [].indexOf.call(p.parentNode.children, p) % 5;
+    var cell = p.closest(".guide") || p;
+    var place = [].indexOf.call(cell.parentNode.children, cell) % 5;
     p.style.setProperty("--wait", place * 0.14 + "s");
     p.classList.add("reveal");
     seen.observe(p);

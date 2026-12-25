@@ -2926,14 +2926,57 @@ button:focus-visible {
   line-height: 1.5;
   color: #463c6b;
 }
-/* Every guide on the shelf has the same size */
-.pf-row-21 .shelf-guide {
-  width: 200px;
+/* The shelf is drawn under each cover, so it follows the books on a phone */
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  row-gap: 32px;
 }
-.pf-row-21 .shelf-guide img {
+.guide {
+  margin: 0;
+}
+.guide-cover {
+  padding: 0 14px;
+  border-bottom: 18px solid #5b2a86;
+  box-shadow: 0 10px 0 #c9b5ec;
+}
+.guide:first-child .guide-cover {
+  border-bottom-left-radius: 5px;
+}
+.guide:last-child .guide-cover {
+  border-bottom-right-radius: 5px;
+}
+.guide img {
+  display: block;
+  width: 100%;
   aspect-ratio: 3 / 4;
+  border-radius: 6px 6px 0 0;
   object-fit: cover;
   object-position: 50% 0;
+}
+.guide figcaption {
+  padding: 24px 14px 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+.guide figcaption span {
+  display: block;
+  color: #463c6b;
+}
+@media (max-width: 860px) {
+  .shelf {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .shelf .guide:last-child {
+    grid-column: 1 / -1;
+  }
+  .shelf .guide:last-child img {
+    width: calc(50% - 14px);
+    margin: 0 auto;
+  }
+  .shelf .guide:last-child figcaption {
+    text-align: center;
+  }
 }
 /* Photos appear little by little */
 .reveal {
@@ -3210,5 +3253,22 @@ button:focus-visible {
   .hello img,
   .hello span {
     transition: none;
+  }
+}
+
+/* A guide rises from the shelf */
+.guide-cover {
+  overflow: visible;
+}
+.guide img.shown {
+  transition:
+    opacity 0.7s ease var(--wait, 0s),
+    translate 0.35s ease,
+    box-shadow 0.35s ease;
+}
+@media (hover: hover) {
+  .guide img.shown:hover {
+    translate: 0 -10px;
+    box-shadow: 0 14px 22px rgba(30, 19, 64, 0.28);
   }
 }
