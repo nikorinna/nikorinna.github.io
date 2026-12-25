@@ -2634,7 +2634,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
-  margin-top: 44px;
+  margin-top: 92px;
 }
 .lueur-steps > div {
   display: flex;
@@ -2836,7 +2836,8 @@ button:focus-visible {
   }
   .lueur-steps {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 60px;
+    margin-top: 76px;
   }
   .night h2 {
     font-size: 40px;
