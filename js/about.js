@@ -23,6 +23,15 @@
     pause.setAttribute("aria-pressed", !on);
   }
   set(playing);
+  // With only a few cards that all fit on screen, there is nothing to move.
+  var nav = document.querySelector(".quotes-nav");
+  function fits() {
+    var all = box.scrollWidth <= box.clientWidth + 8;
+    if (nav) nav.hidden = all;
+    return all;
+  }
+  fits();
+  addEventListener("resize", fits);
   document.querySelector("[data-prev]").addEventListener("click", function () {
     set(false);
     step(-1);
@@ -44,6 +53,6 @@
     held = false;
   });
   setInterval(function () {
-    if (playing && !held && !document.hidden && box.clientWidth) step(1);
+    if (playing && !held && !document.hidden && box.clientWidth && !fits()) step(1);
   }, 10000);
 })();
