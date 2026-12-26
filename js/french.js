@@ -5,36 +5,36 @@
   };
   var words = $("[data-words]");
   if (!words) return;
-  // One sentence for each step of the method, then FrenchType's motto.
+  // One sentence for each step of the method, then the motto of Écris avec Lueur.
   var list = [
     [
       "Small pieces",
-      "I learn better in small steps.",
-      ["J\u2019apprends", "mieux", "par petites", "\u00e9tapes."],
+      "Little by little, I learn new words.",
+      ["Petit \u00e0 petit,", "j\u2019apprends", "de nouveaux", "mots."],
       [2, 0, 3, 1],
     ],
     [
       "Write it twice",
-      "First, I write by hand.",
-      ["D\u2019abord,", "j\u2019\u00e9cris", "\u00e0 la main."],
-      [2, 0, 1],
+      "Before typing, I always write by hand.",
+      ["Avant de taper,", "j\u2019\u00e9cris", "toujours", "\u00e0 la main."],
+      [2, 0, 3, 1],
     ],
     [
       "Say it out loud",
-      "I listen, then I repeat out loud.",
+      "When I hear a sentence, I repeat it out loud.",
       [
-        "J\u2019\u00e9coute,",
-        "puis",
-        "je r\u00e9p\u00e8te",
+        "Quand j\u2019entends",
+        "une phrase,",
+        "je la r\u00e9p\u00e8te",
         "\u00e0 voix haute.",
       ],
       [3, 1, 0, 2],
     ],
     [
       "Learn from errors",
-      "My mistakes become exercises.",
-      ["Mes erreurs", "deviennent", "des exercices."],
-      [1, 2, 0],
+      "Every mistake I correct becomes an exercise.",
+      ["Chaque erreur", "que je corrige", "devient", "un exercice."],
+      [2, 0, 3, 1],
     ],
     [
       "One last light",
@@ -70,7 +70,7 @@
   function start() {
     var s = list[turn];
     done = 0;
-    step.textContent = s[0];
+    step.textContent = turn < 4 ? s[0] + " \u00b7 " + (turn + 1) + " of 4" : s[0];
     goal.textContent = s[1];
     listen.classList.remove("show");
     answer.textContent = "\u2026";
@@ -111,7 +111,7 @@
       message.textContent =
         turn < 4
           ? "Bravo ! That is one more step of my method lit."
-          : "Bravo ! It is also the motto of FrenchType, the tool I built for writing.";
+          : "Bravo ! It is also the motto of Écris avec Lueur, the tool I built for writing.";
       if (steps[turn]) steps[turn].classList.add("lit");
       next.textContent = turn < 4 ? "Next sentence" : "Start again";
       listen.classList.add("show");

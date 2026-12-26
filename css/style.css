@@ -3315,3 +3315,324 @@ button:focus-visible {
     transition: none;
   }
 }
+/* French: the whole game fits on one screen */
+.night {
+  padding: 40px 24px 36px;
+}
+.night-inner {
+  max-width: 1000px;
+}
+.night-intro {
+  max-width: 720px;
+  margin-top: 10px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.night-game {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+  margin-top: 18px;
+}
+.night-play {
+  text-align: left;
+}
+.night-scene {
+  margin-top: 0;
+  padding: 0 0 10px;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 214, 102, var(--glow, 0.08)),
+    transparent
+  );
+}
+.lanterns {
+  flex-wrap: nowrap;
+  gap: 20px;
+  min-height: 58px;
+}
+.lantern {
+  width: 24px;
+  height: 32px;
+  margin-top: 18px;
+}
+.lantern::before {
+  top: -21px;
+  height: 18px;
+}
+.lantern.on {
+  box-shadow: 0 0 24px 8px rgba(255, 209, 102, 0.55);
+}
+.night-lueurs {
+  height: 196px;
+}
+.night-pose {
+  width: 224px;
+  margin-left: -112px;
+}
+.night-step {
+  margin: 0;
+}
+.night-answer {
+  min-height: 44px;
+  margin-top: 6px;
+  font-size: 34px;
+}
+.night-words {
+  justify-content: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+}
+.night .night-words button {
+  padding: 8px 15px;
+}
+.night-message {
+  min-height: 27px;
+  margin-top: 14px;
+}
+.night-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  margin-top: 12px;
+}
+.night .night-listen,
+.night .night-next {
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .night {
+    padding: 14px 16px 14px;
+  }
+  .night h2 {
+    font-size: 32px;
+  }
+  .night-intro {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .night-game {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .night-scene {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 0;
+  }
+  .lanterns {
+    gap: 13px;
+    min-height: 50px;
+  }
+  .night-lueurs {
+    flex: 0 0 136px;
+    height: 118px;
+    margin-top: 0;
+  }
+  .night-pose {
+    width: 134px;
+    margin-left: -67px;
+  }
+  .night-play {
+    text-align: center;
+  }
+  .night .night-step + .night-goal {
+    margin-top: 4px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .night-answer {
+    min-height: 60px;
+    font-size: 26px;
+  }
+  .night-words,
+  .night-actions {
+    justify-content: center;
+  }
+  .night-words {
+    gap: 8px;
+    margin-top: 6px;
+  }
+  .night button,
+  .night .night-words button {
+    min-height: 44px;
+    padding: 6px 14px;
+    font-size: 17px;
+  }
+  .night-message {
+    min-height: 44px;
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+  .night-actions {
+    margin-top: 4px;
+  }
+}
+.night-credit {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #c9b5ec;
+}
+.night-credit a {
+  color: inherit;
+}
+/* Visual work: each section reads on one screen and photos keep their shape */
+.vw-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 72px;
+  padding: 20px 0 4px;
+}
+.vw-portrait {
+  display: block;
+  width: 300px;
+  height: auto;
+  border: 8px solid #ffffff;
+  border-radius: 14px;
+  box-shadow: 14px 14px 0 #c9b5ec;
+}
+.vw-lead {
+  max-width: 600px;
+  margin: 18px 0 0;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1e1340;
+}
+.vw-text {
+  max-width: 680px;
+  margin: 14px 0 0;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #463c6b;
+}
+.vw-white {
+  background: #ffffff;
+}
+.vw-block {
+  max-width: 1208px;
+  margin: 0 auto;
+  padding: 20px 24px 28px;
+}
+.vw-three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 24px;
+}
+.theme-photos {
+  display: grid;
+  grid-template-columns: calc(75% - 3.33px) minmax(0, 1fr);
+  gap: 8px;
+}
+.theme-photos .shot {
+  aspect-ratio: 2 / 3;
+}
+.theme-photos .shot:first-child {
+  grid-row: span 3;
+}
+.theme-photos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.theme-photos .shot:not(:first-child) .shot-note {
+  display: none;
+}
+.theme-name {
+  margin: 14px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #6a3fa0;
+}
+.theme .pf-heading-11 {
+  margin-top: 2px;
+}
+.vw-work figure {
+  margin: 0;
+}
+.vw-work .shot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: #efe6fc;
+}
+.vw-work .shot img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+}
+.vw-work figcaption {
+  padding-top: 14px;
+}
+.vw-today {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 28px;
+  padding: 16px 28px;
+  border-radius: 14px;
+  background: #e1eeff;
+}
+.vw-today > div {
+  flex: 1;
+}
+.vw-today h2,
+.vw-today p {
+  margin: 0;
+}
+.vw-today img {
+  width: 92px;
+  height: auto;
+}
+@media (max-width: 860px) {
+  .vw-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding-top: 8px;
+  }
+  .vw-portrait {
+    order: -1;
+    width: 150px;
+    border-width: 6px;
+    box-shadow: 10px 10px 0 #c9b5ec;
+  }
+  .vw-lead {
+    margin-top: 12px;
+    font-size: 20px;
+  }
+  .vw-three {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+  .vw-three > * {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+  .vw-today {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    text-align: center;
+  }
+  .vw-today > div {
+    flex: 1 0 100%;
+    order: -1;
+  }
+  .vw-today img {
+    width: 64px;
+  }
+}
