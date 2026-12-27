@@ -19,7 +19,7 @@
   <body>
     <div class="pf-page">
       <div class="pf-card-1">
-        <section class="pf-section-1">
+        <section class="pf-section-1 first-screen">
           <div class="pf-block-1">
             <header class="pf-row-1">
               <a class="pf-display-1" href="index.html"
@@ -38,7 +38,7 @@
             </header>
             <div class="vw-hero">
               <div>
-                <h1 class="pf-heading-1">Looking closely</h1>
+                <h1 class="pf-heading-1">Looking<br />closely</h1>
                 <p class="vw-lead">
                   A good photo and a good ad start the same way: deciding what
                   you want people to notice first.
@@ -50,6 +50,10 @@
                   and on the walls of a café. I taught myself, chasing the sun
                   after work until I learned to create my own light.
                 </p>
+                <div class="pf-row-4">
+                  <a class="pf-button-1" href="#photography">See my photos</a
+                  ><a class="pf-link-3" href="#marketing">See my campaigns</a>
+                </div>
               </div>
               <img
                 alt="Black and white self-portrait of Nicole with her Nikon camera"
@@ -70,141 +74,166 @@
             ></path>
           </svg>
         </section>
-        <section class="pf-section-5" id="photography">
+        <section class="pf-section-5 vw-photos" id="photography">
           <div class="vw-block">
+            
+            <div class="themes">
             <h2 class="pf-heading-2">What the camera taught me</h2>
-            <div class="vw-three">
-            <article class="theme">
+            <article class="theme on">
+              <div class="theme-row">
+                <h3 class="pf-heading-11">
+                  <button type="button" aria-expanded="true">Choose what comes first</button>
+                </h3>
+                <p class="theme-name">Food and products</p>
+              </div>
+              <div class="theme-text">
+                <p>A photo session is a small project. It starts long before the camera, with an idea, a plan, a checklist and a clear message.</p>
+                <p>I decide where the light goes. With a flash, I can make night look like day. When something unexpected happens, I look for another way. Some decisions are planned for days and others take a second. Then editing finishes the story.</p>
+              </div>
               <div class="theme-photos">
-                <span class="shot"
-                  ><img
-                    loading="lazy"
+                <div class="shot stage">
+                  <img
                     alt="Photograph by Nicole: a blueberry in blue ink"
-                    src="images/photo-blueberry.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A blueberry in blue ink</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: pasta on blue floral plates"
-                    src="images/photo-pasta.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >Pasta on blue floral plates</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: a chef cooking over tall flames"
-                    src="images/photo-flame.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A chef cooking over tall flames</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: mulled wine with cinnamon"
-                    src="images/photo-mulled-wine.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >Mulled wine with cinnamon</span
-                  ></span
-                >
+                    data-note="A blueberry in blue ink"
+                    src="images/photo-blueberry.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: pasta on blue floral plates" hidden
+                    data-note="Pasta on blue floral plates"
+                    src="images/photo-pasta.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: a chef cooking over tall flames" hidden
+                    data-note="A chef cooking over tall flames"
+                    src="images/photo-flame.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: mulled wine with cinnamon" hidden
+                    data-note="Mulled wine with cinnamon"
+                    src="images/photo-mulled-wine.jpg"
+                  />
+                  <span class="shot-note" aria-hidden="true">A blueberry in blue ink</span>
+                  <button type="button" class="stage-pause" hidden>Pause</button>
+                </div>
+                <div class="thumbs">
+                  <button type="button" aria-label="Show: A blueberry in blue ink" aria-pressed="true">
+                    <img alt="" src="images/photo-blueberry.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: Pasta on blue floral plates" aria-pressed="false">
+                    <img alt="" src="images/photo-pasta.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: A chef cooking over tall flames" aria-pressed="false">
+                    <img alt="" src="images/photo-flame.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: Mulled wine with cinnamon" aria-pressed="false">
+                    <img alt="" src="images/photo-mulled-wine.jpg" />
+                  </button>
+                </div>
               </div>
-              <p class="theme-name">Food and products</p>
-              <h3 class="pf-heading-11">Choose what comes first</h3>
-              <p class="pf-text-28">Light and focus tell people where to look. A page or an app needs the same decision.</p>
             </article>
             <article class="theme">
+              <div class="theme-row">
+                <h3 class="pf-heading-11">
+                  <button type="button" aria-expanded="false">Observe before acting</button>
+                </h3>
+                <p class="theme-name">Nature</p>
+              </div>
+              <div class="theme-text">
+                <p>Nature doesn't follow my plan. I check the forecast, and sometimes the day does something else. An animal appears out of nowhere, just when I wasn't expecting it.</p>
+                <p>So I wait, listen and look for my protagonist. The first try doesn't always work. And sometimes I find the best photo later, at home, hidden in a series. I had felt the moment before I really saw it.</p>
+              </div>
               <div class="theme-photos">
-                <span class="shot"
-                  ><img
-                    loading="lazy"
+                <div class="shot stage">
+                  <img
                     alt="Photograph by Nicole: a monarch butterfly on a purple flower"
-                    src="images/photo-monarch.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A monarch butterfly on a purple flower</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: a tree swallow on driftwood"
-                    src="images/photo-swallow.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A tree swallow on driftwood</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: a bumblebee on a purple thistle"
-                    src="images/photo-bee.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A bumblebee on a purple thistle</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: a sparrow on snow and dry leaves"
-                    src="images/photo-sparrow.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >A sparrow on snow and dry leaves</span
-                  ></span
-                >
+                    data-note="A monarch butterfly on a purple flower"
+                    src="images/photo-monarch.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: a tree swallow on driftwood" hidden
+                    data-note="A tree swallow on driftwood"
+                    src="images/photo-swallow.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: a bumblebee on a purple thistle" hidden
+                    data-note="A bumblebee on a purple thistle"
+                    src="images/photo-bee.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: a sparrow on snow and dry leaves" hidden
+                    data-note="A sparrow on snow and dry leaves"
+                    src="images/photo-sparrow.jpg"
+                  />
+                  <span class="shot-note" aria-hidden="true">A monarch butterfly on a purple flower</span>
+                  <button type="button" class="stage-pause" hidden>Pause</button>
+                </div>
+                <div class="thumbs">
+                  <button type="button" aria-label="Show: A monarch butterfly on a purple flower" aria-pressed="true">
+                    <img alt="" src="images/photo-monarch.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: A tree swallow on driftwood" aria-pressed="false">
+                    <img alt="" src="images/photo-swallow.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: A bumblebee on a purple thistle" aria-pressed="false">
+                    <img alt="" src="images/photo-bee.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: A sparrow on snow and dry leaves" aria-pressed="false">
+                    <img alt="" src="images/photo-sparrow.jpg" />
+                  </button>
+                </div>
               </div>
-              <p class="theme-name">Nature</p>
-              <h3 class="pf-heading-11">Observe before acting</h3>
-              <p class="pf-text-28">Waiting quietly shows you what a quick look misses. It is also how I like to start a project.</p>
             </article>
             <article class="theme">
-              <div class="theme-photos">
-                <span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: the CN Tower against pink and lilac clouds"
-                    src="images/city-cn-tower.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >The CN Tower against pink and lilac clouds</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: The Absolute Towers, nicknamed the Marilyn Monroe towers, Mississauga"
-                    src="images/city-towers.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >The Absolute Towers, nicknamed the Marilyn Monroe towers, Mississauga</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: The Canadian National Exhibition, at the end of every summer in Toronto"
-                    src="images/city-ferris-wheels.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >The Canadian National Exhibition, at the end of every summer in Toronto</span
-                  ></span
-                ><span class="shot"
-                  ><img
-                    loading="lazy"
-                    alt="Photograph by Nicole: Kariya Park, a Japanese garden in Mississauga"
-                    src="images/city-pond.jpg" /><span
-                    class="shot-note"
-                    aria-hidden="true"
-                    >Kariya Park, a Japanese garden in Mississauga</span
-                  ></span
-                >
+              <div class="theme-row">
+                <h3 class="pf-heading-11">
+                  <button type="button" aria-expanded="false">Look again</button>
+                </h3>
+                <p class="theme-name">My new cities</p>
               </div>
-              <p class="theme-name">My new cities</p>
-              <h3 class="pf-heading-11">Look again</h3>
-              <p class="pf-text-28">I discovered Mississauga and Toronto on foot, always with my camera. A familiar place still has something new to show.</p>
+              <div class="theme-text">
+                <p>When you are new in a city, everything surprises you. The real exercise is to keep looking that way at the street you walk every day.</p>
+                <p>I discovered Mississauga and Toronto on foot. Often I don't plan to take a photo, but my camera comes with me, ready for the unexpected. The light moves, someone walks by, and for a second a familiar place is new again.</p>
+              </div>
+              <div class="theme-photos">
+                <div class="shot stage">
+                  <img
+                    alt="Photograph by Nicole: the CN Tower against pink and lilac clouds"
+                    data-note="The CN Tower against pink and lilac clouds"
+                    src="images/city-cn-tower.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: The Absolute Towers, nicknamed the Marilyn Monroe towers, Mississauga" hidden
+                    data-note="The Absolute Towers, nicknamed the Marilyn Monroe towers, Mississauga"
+                    src="images/city-towers.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: The Canadian National Exhibition, at the end of every summer in Toronto" hidden
+                    data-note="The Canadian National Exhibition, at the end of every summer in Toronto"
+                    src="images/city-ferris-wheels.jpg"
+                  />
+                  <img
+                    alt="Photograph by Nicole: Kariya Park, a Japanese garden in Mississauga" hidden
+                    data-note="Kariya Park, a Japanese garden in Mississauga"
+                    src="images/city-pond.jpg"
+                  />
+                  <span class="shot-note" aria-hidden="true">The CN Tower against pink and lilac clouds</span>
+                  <button type="button" class="stage-pause" hidden>Pause</button>
+                </div>
+                <div class="thumbs">
+                  <button type="button" aria-label="Show: The CN Tower against pink and lilac clouds" aria-pressed="true">
+                    <img alt="" src="images/city-cn-tower.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: The Absolute Towers, nicknamed the Marilyn Monroe towers, Mississauga" aria-pressed="false">
+                    <img alt="" src="images/city-towers.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: The Canadian National Exhibition, at the end of every summer in Toronto" aria-pressed="false">
+                    <img alt="" src="images/city-ferris-wheels.jpg" />
+                  </button>
+                  <button type="button" aria-label="Show: Kariya Park, a Japanese garden in Mississauga" aria-pressed="false">
+                    <img alt="" src="images/city-pond.jpg" />
+                  </button>
+                </div>
+              </div>
             </article>
             </div>
           </div>
@@ -224,8 +253,11 @@
           <div class="vw-block">
             <h2 class="pf-heading-2">From one idea to a campaign</h2>
             <p class="vw-text">
-              Three class projects from my studies in Advertising and Marketing
-              Communications. They are not commissions.
+              One image can open many doors: a street ad, a set of posters, a
+              magazine page. For each of these projects I looked for one idea
+              and built everything around it. I made them in class, while I
+              studied Advertising and Marketing Communications. They are not
+              commissions, and the scenes are mockups.
             </p>
             <div class="vw-three vw-work">
               <figure>
@@ -257,7 +289,7 @@
                 >
                 <figcaption>
                   <h3 class="pf-heading-11">A campaign in sequence</h3>
-                  <p class="pf-text-28">Three DoorDash posters that tell one story in the time it takes to ride the escalator.</p>
+                  <p class="pf-text-28">Three DoorDash posters that tell one story in the time it takes to ride the escalator. I made the composition, and the rider in the middle is an AI-generated image.</p>
                 </figcaption>
               </figure>
               <figure>
