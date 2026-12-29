@@ -1,25 +1,201 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Esmeralda | Nicole Venegas</title>
-<link rel="icon" href="images/logo-cat-nav.png">
-<link rel="stylesheet" href="css/style.css">
-<style>.case{max-width:960px;margin:auto;padding:clamp(20px,5vw,64px);line-height:1.6}.case img{max-width:100%;height:auto;border-radius:16px}.case h1{line-height:1.1}.case h2{margin-top:2rem}.case nav{display:flex;gap:1rem;flex-wrap:wrap}.case a{color:#56358a}.case figure{margin:1.5rem 0}</style>
-</head><body><main class="case">
-<nav aria-label="Main"><a href="index.html">Nicole Venegas</a><a href="visual-work.html">Visual work</a></nav>
-<h1>La Esmeralda</h1>
-<p>Exploring 3D storytelling with code and AI assistance.</p>
-<figure><img src="images/esmeralda-hero.jpg" alt="Artistic 3D rendering of the training ship Esmeralda at sunset"></figure>
-<h2>The goal</h2>
-<p>I wanted to see how a scene could feel convincing on a phone through moving water, wind-driven cloth, light and camera movement. I directed the visual language and shot list, reviewed iterations and made the creative decisions with AI assistants supporting implementation.</p>
-<h2>Building one layer at a time</h2>
-<p>I started with a house by the water to compare geometry, materials, reflections and lighting. A river scene helped explore flow, mist and selective glow. I then applied the techniques to a 30-second vertical ship sequence using Three.js, WebGL and custom shaders.</p>
-<figure><img src="images/esmeralda-process.jpg" alt="Comparison of early ship render, flag orientation correction and final scene"></figure>
-<h2>What changed</h2>
-<p>The first camera views left the ship too far away. Later iterations clarified the flag and hull lettering, slowed the camera path and added a lighthouse. The final sequence combines procedural geometry, cloth simulation, texture maps, lighting and an original synthesised score.</p>
-<h2>Scope and credits</h2>
-<p>Creative direction, research and review by Nicole Venegas. Implementation developed with AI assistance. This is an unofficial artistic recreation, independent of the Chilean Navy. Lettering and rigging are approximate. Textures from Poly Haven, with credits and licenses documented in the repository.</p>
-<p><a class="pf-button-1" href="https://github.com/nikorinna/esmeralda-3d">Explore the code and video</a> <a href="index.html#esmeralda">Back to projects</a></p>
-</main></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La Esmeralda | Nicole Venegas</title>
+    <meta
+      name="description"
+      content="How Nicole Venegas directed a 30-second 3D film of a tall ship at sunset, made with code."
+    />
+    <link rel="icon" href="images/logo-cat-nav.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Nunito+Sans:wght@400;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  
+    <style>
+      .es-top { padding-bottom: 56px; }
+      .es-wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; font-family: "Nunito Sans", sans-serif; font-size: 18px; line-height: 1.6; color: #2e1a47; }
+      .es-wrap p { margin: 0 0 16px; max-width: 68ch; }
+      .es-wrap img, .es-wrap video { display: block; width: 100%; height: auto; border-radius: 16px; }
+      .es-hero { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: center; margin-top: 24px; }
+      .es-lead { font-size: 21px; margin-top: 16px !important; }
+      .es-main { background: #fff; padding: 56px 0 24px; }
+      .es-main h2 { font-family: "Jersey 10", sans-serif; font-weight: 400; font-size: 44px; line-height: 1.05; margin: 0 0 16px; }
+      .es-main h3 { font-size: 21px; line-height: 1.3; margin: 0 0 8px; }
+      .es-main section { margin: 0 0 64px; }
+      .es-wrap figure { margin: 24px 0 0; }
+      .es-wrap figcaption { font-size: 16px; margin-top: 10px; }
+      .es-fix { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; margin-top: 28px; }
+      .es-fix p { margin: 0; }
+      .es-video { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 40px; align-items: center; }
+      .es-links { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 24px; }
+      .es-small { font-size: 16px; }
+      @media (max-width: 760px) {
+        .es-hero, .es-fix, .es-video { grid-template-columns: 1fr; gap: 20px; }
+        .es-main h2 { font-size: 38px; }
+        .es-video video { max-width: 320px; margin: 0 auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pf-page">
+      <div class="pf-card-1">
+        <section class="pf-section-1 es-top" id="top">
+          <div class="pf-block-1">
+            <header class="pf-row-1">
+              <a class="pf-display-1" href="index.html"
+                ><img alt="" class="pf-image-1" src="images/logo-cat-nav.png" />Nicole Venegas</a
+              >
+              <nav aria-label="Main" class="pf-row-2">
+                <a class="pf-link-1" href="index.html">Projects</a
+                ><a class="pf-link-2" href="about.html">About me</a
+                ><a class="pf-link-2" href="french.html">French</a
+                ><a class="pf-link-2" href="visual-work.html">Visual work</a>
+              </nav>
+            </header>
+            <div class="es-wrap es-hero">
+              <div>
+                <h1 class="pf-heading-1">La Esmeralda</h1>
+                <p class="es-lead">
+                  A tall ship at sunset, made entirely with code. I wanted to
+                  find out what makes a scene feel real.
+                </p>
+                <div class="es-links">
+                  <a class="pf-button-1" href="#film">Watch the film</a>
+                  <a class="pf-link-3" href="https://github.com/nikorinna/esmeralda-3d">See the project on GitHub</a>
+                </div>
+              </div>
+              <img src="images/esmeralda-ship.jpg" width="1080" height="608" alt="The training ship Esmeralda sailing at sunset, a 3D scene made with code" />
+            </div>
+          </div>
+        </section>
+        <main class="es-main">
+          <div class="es-wrap">
+            <section>
+              <h2>It started with a flat drawing</h2>
+              <p>
+                I asked for the <em>Esmeralda</em>, Chile's training ship,
+                sailing at sunset, with the cadets up on the yards and the flag
+                in the wind. What I got had beautiful colours, but the sails
+                were rectangles and almost nothing moved.
+              </p>
+              <p>
+                "Make it more realistic" was not going to fix it. I needed to
+                name what was missing.
+              </p>
+              <figure>
+                <img src="images/esmeralda-sketch-vs-final.jpg" width="1656" height="450" alt="Left: the first flat sketch. Right: the final 3D scene" />
+                <figcaption>The first sketch and the final scene.</figcaption>
+              </figure>
+            </section>
+            <section>
+              <h2>So I practised on something smaller</h2>
+              <p>
+                I studied how creators build 3D scenes and found the same
+                techniques again and again: real textures, reflections, low
+                light, cloth that reacts to the wind. I tested them on a house
+                by the water, changing one thing at a time.
+              </p>
+              <figure>
+                <img loading="lazy" src="images/esmeralda-house.jpg" width="1636" height="500" alt="The same house in four steps: simple boxes, materials, evening light, and water with haze" />
+                <figcaption>Simple boxes, then materials, then evening light, then water and haze.</figcaption>
+              </figure>
+              <figure>
+                <img loading="lazy" src="images/esmeralda-river.jpg" width="1212" height="520" alt="A river at dusk before and after adding current, mist and glow" />
+                <figcaption>A river at dusk, before and after current, mist and glow.</figcaption>
+              </figure>
+            </section>
+            <section>
+              <h2>Then I directed the ship</h2>
+              <p>
+                I planned seven shots, each with one job, and reviewed three
+                versions. These notes changed the film the most.
+              </p>
+              <div class="es-fix">
+                <img loading="lazy" src="images/esmeralda-flag.jpg" width="976" height="360" alt="The flag before, with the star on the right, and after, with the star on the left" />
+                <div><h3>The flag was backwards</h3><p>The camera was filming it from behind. I moved the camera to the other side of the ship, and the flag became simulated cloth, with real weight.</p></div>
+              </div>
+              <div class="es-fix">
+                <img loading="lazy" src="images/esmeralda-name.jpg" width="976" height="360" alt="The ship's name before, small and faint, and after, large and clear" />
+                <div><h3>The name was hard to read</h3><p>On a phone, it was almost lost. I gave it its own close-up and more time on screen.</p></div>
+              </div>
+              <div class="es-fix">
+                <img loading="lazy" src="images/esmeralda-camera.jpg" width="976" height="360" alt="Diagram of the camera path: sharp turns before, one smooth curve after" />
+                <div><h3>The camera felt mechanical</h3><p>One long, smooth curve replaced a path full of sharp turns.</p></div>
+              </div>
+            </section>
+            <section id="film" class="es-video">
+              <video controls playsinline preload="none" poster="images/esmeralda-poster.jpg" width="720" height="1280" aria-label="La Esmeralda, a 30-second film with original music">
+                <source src="video/esmeralda.mp4" type="video/mp4" />
+              </video>
+              <div>
+                <h2>The film</h2>
+                <p>
+                  Thirty seconds, with the sea, the cloth, the light and the
+                  music all generated with code. Turn the sound on.
+                </p>
+                <p>
+                  The biggest lesson: naming what was missing worked better
+                  than asking for more.
+                </p>
+                <div class="es-links">
+                  <a class="pf-button-1" href="https://github.com/nikorinna/esmeralda-3d/blob/main/docs/CASE_STUDY.md">Read the full case study</a>
+                  <a class="pf-link-3" href="https://github.com/nikorinna/esmeralda-3d/blob/main/docs/TECHNIQUES.md">See the techniques</a>
+                </div>
+              </div>
+            </section>
+            <p class="es-small">
+              Concept, research, creative direction and review by Nicole
+              Venegas. Built with Three.js, with Claude as my coding partner and
+              support from ChatGPT and Codex. Textures by Poly Haven (CC0). This
+              is an unofficial, educational recreation, not affiliated with the
+              Chilean Navy and not an exact model of the ship.
+            </p>
+          </div>
+        </main>
+        <footer class="pf-section-4" id="contact">
+          <div class="pf-row-13">
+            <div class="pf-block-10">
+              <h2 class="pf-heading-2">Always curious. Always building.</h2>
+              <p class="pf-text-6">
+                Is there a task that keeps repeating, or an idea that is hard to
+                explain? Send me an invitation on LinkedIn with a short note.
+              </p>
+              <div class="pf-row-14">
+                <a
+                  class="pf-button-1"
+                  href="https://www.linkedin.com/in/nicolevenegasp/"
+                  >Connect on LinkedIn</a
+                ><a class="pf-link-5" href="https://github.com/nikorinna"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <img
+              loading="lazy"
+              alt="Lueur, a small moth holding a lantern"
+              class="pf-image-35 lueur-foot"
+              src="images/lueur-animated.gif"
+            />
+          </div>
+          <div class="foot">
+            <nav aria-label="Pages">
+              <a href="index.html">Projects</a><a href="about.html">About me</a
+              ><a href="french.html">French</a
+              ><a href="visual-work.html">Visual work</a>
+            </nav>
+            <a class="to-top" href="#top">Back to top ↑</a
+            ><a class="foot-next" href="index.html"
+              >All projects &rarr;</a
+            >
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script src="js/motion.js"></script>
+  </body>
+</html>
