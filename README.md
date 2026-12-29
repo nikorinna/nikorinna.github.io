@@ -11,7 +11,7 @@ My personal site: the tools I make, how I study French, my marketing projects an
 | `index.html` | Projects, with a small Penguin Care demo you can click |
 | `about.html` | My path from teaching and photography to marketing and communications |
 | `french.html` | How I study French, and the guides and tools I made |
-| `esmeralda.html` | How I directed a 30-second 3D film of a tall ship, made with code |
+| `esmeralda.html` | How I directed a 30-second 3D film of a tall ship, built with Three.js |
 | `visual-work.html` | Marketing projects from Sheridan College, and photography |
 
 ## How it was made
