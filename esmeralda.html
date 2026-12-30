@@ -39,6 +39,13 @@
         .es-main h2 { font-size: 38px; }
         .es-video video { max-width: 320px; margin: 0 auto; }
       }
+      .es-films { list-style: none; margin: 24px 0 0; padding: 0; border-top: 2px solid #1e1340; max-width: 820px; }
+      .es-films li { border-bottom: 2px solid #1e1340; }
+      .es-films a, .es-films .now { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2px 24px; padding: 14px 12px; color: #1e1340; text-decoration: none; }
+      .es-films a:hover { background: #dce4fb; }
+      .es-films .now { background: #ffe9d2; }
+      .es-films b { font: 400 32px/1.1 "Jersey 10", sans-serif; }
+      .es-films span { font-size: 16px; }
     </style>
   </head>
   <body>
@@ -148,6 +155,14 @@
                   <a class="pf-link-3" href="https://github.com/nikorinna/esmeralda-3d/blob/main/docs/TECHNIQUES.md">See the techniques</a>
                 </div>
               </div>
+            </section>
+            <section id="films">
+              <h2>3D films</h2>
+              <ul class="es-films">
+                <li><a href="https://nikorinna.github.io/port-credit-3d/"><b>Port Credit</b><span>A flight over a real waterfront</span></a></li>
+                <li class="now" aria-current="page"><b>La Esmeralda</b><span>You are here</span></li>
+                <li><a href="index.html#projects"><b>All projects</b><span>French tools, widgets and visual work</span></a></li>
+              </ul>
             </section>
             <p class="es-small">
               Concept, research, creative direction and review by Nicole
