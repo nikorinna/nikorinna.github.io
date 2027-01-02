@@ -4175,3 +4175,6 @@ button:focus-visible {
 .pf-display-1 .brand-name strong,.name .brand-name strong{display:block!important;font-size:22px!important;font-weight:700!important;line-height:1.15}
 .pf-display-1 .brand-name small,.name .brand-name small{display:block!important;font-size:13px!important;font-weight:600!important;line-height:1.25}
 @media(max-width:800px){.pf-display-1 .brand-name strong,.name .brand-name strong{font-size:20px!important}.pf-display-1 .brand-name small,.name .brand-name small{font-size:12px!important}}
+
+/* Consistent compact cat mark */
+.pf-display-1 .pf-image-1{width:37px;height:37px;flex:0 0 37px}@media(max-width:800px){.pf-display-1 .pf-image-1{width:32px;height:32px;flex-basis:32px}}
