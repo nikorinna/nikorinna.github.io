@@ -4253,19 +4253,15 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible,input:focus-v
 a[class*="pf-button-"]:active,a.button:active,button:active,[role="button"]:active{transform:translateY(0);box-shadow:none}
 @media(prefers-reduced-motion:reduce){a,button,[role="button"],input{transition:none!important;transform:none!important}}
 
-/* Lueur learning activity: tonal lavender, Brand Kit 1.2 */
-.night{background:linear-gradient(125deg,#F0EBFA,#D0BCE9);color:#381337}
-.night h2,.night-step,.night-goal strong,.night-message{color:#381337}
-.night-intro,.night-goal,.night-credit{color:#49306B}
-.night-answer{color:#49306B}
-.night button{background:#FAF8FF;border-color:#765493;color:#381337}
-.night button:not(:disabled):hover{background:#49306B;border-color:#49306B;color:#fff}
-.night button:disabled{background:transparent;color:#49306B;opacity:.5}
-.night button.wrong{border-color:#A52B49}
-.night button:focus-visible{outline-color:#49306B}
-.night .night-next{background:#381337;border-color:#381337;color:#fff}
-.night .lantern{background:#CDBEE3;border-color:#765493}
-.night .lantern::before{background:#765493}
-.night .lantern.on{background:#FFE48A;border-color:#B77A16;box-shadow:0 0 24px 8px #FFD16680}
-.night-pose{filter:brightness(calc(.65 + var(--moth,.7)*.35))}
-.wave-night{background:#D0BCE9}
+/* Lueur: original night scene, lifted 6% toward white */
+#practice.night{background:#312253;color:#fff}
+#practice.night h2{color:#fff!important}
+#practice .night-step,#practice .night-goal strong,#practice .night-message{color:#fff}
+#practice .night-intro,#practice .night-goal{color:#e4dafa}
+#practice .night-credit{color:#d9c9f5}
+#practice .night-answer{color:#ffe48a}
+#practice button:not(:disabled):hover{background:#fff;color:#312253;border-color:#fff}
+#practice .night-next{background:#ffe48a;color:#312253;border-color:#ffe48a}
+#practice .night-credit a:hover{color:#fff}
+.wave-night{background:#312253}
+.pf-shape-3:has(+ #practice) path{fill:#312253}
