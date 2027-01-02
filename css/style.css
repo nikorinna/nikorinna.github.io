@@ -4201,3 +4201,9 @@ body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:
 .film-hero{padding-bottom:0}.film-hero .es-hero>img{width:100%;height:auto;object-fit:contain}
 .about-hero>svg,.french-hero>svg,.film-hero>svg,.visual-hero>svg{height:40px;background:transparent;display:block;width:100%}
 @media(max-width:760px){.about-hero .pf-row-15,.french-hero .pf-row-20,.film-hero .es-hero{grid-template-columns:1fr;min-height:0;gap:24px;padding:24px 0 32px}.about-hero .pf-heading-1,.french-hero .pf-heading-1,.film-hero .pf-heading-1,.visual-hero .pf-heading-1{font-size:42px}}
+
+/* Continuous cover: spacing belongs above the terminal wave, never below it. */
+.pf-section-1.film-hero,.about-hero,.french-hero,.visual-hero,.studio-hero{padding-bottom:0!important;row-gap:0!important}
+.film-hero .es-hero,.about-hero .pf-row-15,.french-hero .pf-row-20{min-height:500px;padding-bottom:64px}
+.film-hero>svg,.about-hero>svg,.french-hero>svg,.visual-hero>svg,.studio-hero>svg{display:block;flex:none;margin:0!important;background:transparent!important}
+@media(max-width:760px){.film-hero .es-hero,.about-hero .pf-row-15,.french-hero .pf-row-20{min-height:0;padding-bottom:40px}}
