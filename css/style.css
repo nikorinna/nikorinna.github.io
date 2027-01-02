@@ -4207,3 +4207,13 @@ body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:
 .film-hero .es-hero,.about-hero .pf-row-15,.french-hero .pf-row-20{min-height:500px;padding-bottom:64px}
 .film-hero>svg,.about-hero>svg,.french-hero>svg,.visual-hero>svg,.studio-hero>svg{display:block;flex:none;margin:0!important;background:transparent!important}
 @media(max-width:760px){.film-hero .es-hero,.about-hero .pf-row-15,.french-hero .pf-row-20{min-height:0;padding-bottom:40px}}
+
+/* Compact editorial contact footer, subordinate to page headings. */
+.pf-section-4 .pf-row-13{padding-top:24px;padding-bottom:36px;column-gap:40px;row-gap:20px}
+.pf-section-4 .pf-block-10 .pf-heading-2{font-size:clamp(28px,3vw,38px);line-height:1.18;margin:0}
+.pf-section-4 .pf-text-6{font-size:16px;line-height:1.55;margin-top:12px;max-width:540px}
+.pf-section-4 .pf-row-14{margin-top:18px;gap:12px 20px;align-items:center;font-size:15px}
+.pf-section-4 .pf-row-14 .pf-button-1{font-size:15px;padding:12px 18px;min-height:0}
+.pf-section-4 .pf-image-15{width:104px;height:auto;object-fit:contain}
+.pf-section-4 .studio-footer-mark{width:132px}
+@media(max-width:760px){.pf-section-4 .pf-row-13{padding-top:20px;padding-bottom:28px;gap:20px}.pf-section-4 .pf-block-10{flex-basis:100%}.pf-section-4 .studio-footer-mark{width:100px}}
