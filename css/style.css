@@ -4224,3 +4224,15 @@ body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:
 .first-screen>.pf-block-1>:last-child,.film-hero>.pf-block-1>:last-child{flex:1 0 auto;align-content:center}
 .first-screen>svg,.film-hero>svg{flex:0 0 auto;margin-top:auto!important;margin-bottom:0!important}
 .film-hero .es-hero{width:100%}
+
+/* Editorial hierarchy and balanced viewport covers, shared across the portfolio. */
+.pf-page h1,.pf-page h2,.pf-page h3{font-family:var(--nv-editorial);font-weight:700;color:var(--nv-plum)}
+.pf-page h2{font-size:clamp(30px,3.4vw,46px);line-height:1.18}
+.pf-page h3{font-size:clamp(22px,2.1vw,30px);line-height:1.25}
+.first-screen .pf-heading-1,.film-hero .pf-heading-1{font-size:clamp(42px,min(5.6vw,10svh),76px);line-height:1.12}
+.first-screen>.pf-block-1,.film-hero>.pf-block-1{justify-content:flex-start}
+.first-screen>.pf-block-1>:last-child,.film-hero>.pf-block-1>:last-child{flex:0 0 auto;align-content:center}
+.first-screen .pf-row-3,.first-screen .pf-row-15,.first-screen .pf-row-20,.first-screen .vw-hero,.film-hero .es-hero{min-height:0;padding-top:clamp(32px,7vh,76px);padding-bottom:40px}
+.first-screen>svg,.film-hero>svg{height:80px;margin-top:auto!important;background:transparent!important}
+.pf-section-4 .pf-block-10 .pf-heading-2{font-size:clamp(28px,3vw,38px)}
+@media(max-width:860px){.first-screen .pf-heading-1,.film-hero .pf-heading-1{font-size:clamp(39px,8vw,54px)}.first-screen .pf-row-3,.first-screen .pf-row-15,.first-screen .pf-row-20,.first-screen .vw-hero,.film-hero .es-hero{padding-top:24px;padding-bottom:32px}.first-screen>svg,.film-hero>svg{height:40px}}
