@@ -4169,3 +4169,9 @@ button:focus-visible {
 .pf-image-1,.name img{width:44px;height:44px;flex:0 0 44px;object-fit:contain;border-radius:0}
 .pf-row-2,.bar nav{font-size:17px;font-weight:700;gap:0 26px}
 @media(max-width:800px){.brand-name strong{font-size:20px}.brand-name small{font-size:12px}.pf-image-1,.name img{width:38px;height:38px;flex-basis:38px}.pf-row-2,.bar nav{gap:0 18px;font-size:15px}}
+
+/* Explicit masthead hierarchy, including browsers with inherited inline styles */
+.pf-display-1 .brand-name,.name .brand-name{display:flex!important;flex-direction:column!important;align-items:flex-start;gap:3px;line-height:1.15}
+.pf-display-1 .brand-name strong,.name .brand-name strong{display:block!important;font-size:22px!important;font-weight:700!important;line-height:1.15}
+.pf-display-1 .brand-name small,.name .brand-name small{display:block!important;font-size:13px!important;font-weight:600!important;line-height:1.25}
+@media(max-width:800px){.pf-display-1 .brand-name strong,.name .brand-name strong{font-size:20px!important}.pf-display-1 .brand-name small,.name .brand-name small{font-size:12px!important}}
