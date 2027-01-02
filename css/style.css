@@ -4190,3 +4190,14 @@ body:has(.studio-hero) a[class*="pf-link-"]:hover{color:#69458a;text-decoration:
 }
 body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){body:has(.studio-hero) a,.studio-hero .pf-image-1,.studio-hero .hero-logo{transition:none!important;transform:none!important}}
+
+/* Shared editorial cover geometry */
+.about-hero,.french-hero,.film-hero,.visual-hero{min-height:0}
+.about-hero>.pf-block-1,.french-hero>.pf-block-1,.film-hero>.pf-block-1,.visual-hero>.pf-block-1{display:block}
+.about-hero .pf-row-15,.french-hero .pf-row-20,.film-hero .es-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;min-height:420px;padding:40px 0 48px;margin:0;max-width:none}
+.about-hero .pf-heading-1,.french-hero .pf-heading-1,.film-hero .pf-heading-1,.visual-hero .pf-heading-1{font-size:clamp(42px,5vw,64px);line-height:1.12}
+.about-hero .pf-text-7,.french-hero .pf-text-17,.film-hero .es-lead{font-size:18px;line-height:1.6}
+.about-hero .pf-image-16{width:100%;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;margin:0}
+.film-hero{padding-bottom:0}.film-hero .es-hero>img{width:100%;height:auto;object-fit:contain}
+.about-hero>svg,.french-hero>svg,.film-hero>svg,.visual-hero>svg{height:40px;background:transparent;display:block;width:100%}
+@media(max-width:760px){.about-hero .pf-row-15,.french-hero .pf-row-20,.film-hero .es-hero{grid-template-columns:1fr;min-height:0;gap:24px;padding:24px 0 32px}.about-hero .pf-heading-1,.french-hero .pf-heading-1,.film-hero .pf-heading-1,.visual-hero .pf-heading-1{font-size:42px}}
