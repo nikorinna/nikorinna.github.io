@@ -4252,3 +4252,20 @@ a.pf-button-1:hover,a.pf-button-2:hover,a.pf-button-8:hover,a.button:hover,.top 
 a:focus-visible,button:focus-visible,[role="button"]:focus-visible,input:focus-visible{outline:3px solid #69458a;outline-offset:4px}
 a[class*="pf-button-"]:active,a.button:active,button:active,[role="button"]:active{transform:translateY(0);box-shadow:none}
 @media(prefers-reduced-motion:reduce){a,button,[role="button"],input{transition:none!important;transform:none!important}}
+
+/* Lueur learning activity: tonal lavender, Brand Kit 1.2 */
+.night{background:linear-gradient(125deg,#F0EBFA,#D0BCE9);color:#381337}
+.night h2,.night-step,.night-goal strong,.night-message{color:#381337}
+.night-intro,.night-goal,.night-credit{color:#49306B}
+.night-answer{color:#49306B}
+.night button{background:#FAF8FF;border-color:#765493;color:#381337}
+.night button:not(:disabled):hover{background:#49306B;border-color:#49306B;color:#fff}
+.night button:disabled{background:transparent;color:#49306B;opacity:.5}
+.night button.wrong{border-color:#A52B49}
+.night button:focus-visible{outline-color:#49306B}
+.night .night-next{background:#381337;border-color:#381337;color:#fff}
+.night .lantern{background:#CDBEE3;border-color:#765493}
+.night .lantern::before{background:#765493}
+.night .lantern.on{background:#FFE48A;border-color:#B77A16;box-shadow:0 0 24px 8px #FFD16680}
+.night-pose{filter:brightness(calc(.65 + var(--moth,.7)*.35))}
+.wave-night{background:#D0BCE9}
