@@ -4178,3 +4178,9 @@ button:focus-visible {
 
 /* Consistent compact cat mark */
 .pf-display-1 .pf-image-1{width:37px;height:37px;flex:0 0 37px}@media(max-width:800px){.pf-display-1 .pf-image-1{width:32px;height:32px;flex-basis:32px}}
+
+/* Home: restrained, purposeful interaction */
+.studio-hero .pf-image-1,.studio-hero .hero-logo,.studio-hero .pf-button-1,.studio-hero .pf-row-2 a,.studio-hero .pf-link-3,#projects .pf-block-4 a,#projects .pf-link-4,#projects .pf-row-6 a{transition:transform 220ms ease,box-shadow 220ms ease,color 220ms ease,background-color 220ms ease}
+@media(hover:hover) and (pointer:fine){.studio-hero .pf-display-1:hover .pf-image-1{transform:translateY(-2px) rotate(-5deg)}.studio-hero .hero-art:hover .hero-logo{transform:translateY(-5px)}.studio-hero .pf-button-1:hover{transform:translateY(-3px);box-shadow:0 7px 18px #38133725}.studio-hero .pf-row-2 a:hover,.studio-hero .pf-link-3:hover,#projects .pf-link-4:hover{color:#69458a;text-decoration:underline;text-underline-offset:6px}#projects .pf-block-4 a:hover{transform:translateX(3px);box-shadow:0 3px 10px #38133715}#projects .pf-row-6 a:hover{transform:translateY(-2px)}}
+.studio-hero a:focus-visible,#projects a:focus-visible{outline:3px solid #49306b;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.studio-hero .pf-image-1,.studio-hero .hero-logo,.studio-hero .pf-button-1,.studio-hero .pf-row-2 a,.studio-hero .pf-link-3,#projects .pf-block-4 a,#projects .pf-link-4,#projects .pf-row-6 a{transition:none!important;transform:none!important}}
