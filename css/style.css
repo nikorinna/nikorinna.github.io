@@ -4192,8 +4192,8 @@ body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:
 @media(prefers-reduced-motion:reduce){body:has(.studio-hero) a,.studio-hero .pf-image-1,.studio-hero .hero-logo{transition:none!important;transform:none!important}}
 
 /* Shared editorial cover geometry */
-.about-hero,.french-hero,.film-hero,.visual-hero{min-height:0}
-.about-hero>.pf-block-1,.french-hero>.pf-block-1,.film-hero>.pf-block-1,.visual-hero>.pf-block-1{display:block}
+
+
 .about-hero .pf-row-15,.french-hero .pf-row-20,.film-hero .es-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;min-height:420px;padding:40px 0 48px;margin:0;max-width:none}
 .about-hero .pf-heading-1,.french-hero .pf-heading-1,.film-hero .pf-heading-1,.visual-hero .pf-heading-1{font-size:clamp(42px,5vw,64px);line-height:1.12}
 .about-hero .pf-text-7,.french-hero .pf-text-17,.film-hero .es-lead{font-size:18px;line-height:1.6}
@@ -4217,3 +4217,10 @@ body:has(.studio-hero) a:focus-visible{outline:3px solid #49306b;outline-offset:
 .pf-section-4 .pf-image-15{width:104px;height:auto;object-fit:contain}
 .pf-section-4 .studio-footer-mark{width:132px}
 @media(max-width:760px){.pf-section-4 .pf-row-13{padding-top:20px;padding-bottom:28px;gap:20px}.pf-section-4 .pf-block-10{flex-basis:100%}.pf-section-4 .studio-footer-mark{width:100px}}
+
+/* Full viewport covers: the terminal wave is the last flex item. */
+.first-screen,.film-hero{box-sizing:border-box;display:flex;flex-direction:column;min-height:calc(100svh / var(--big, 1));padding-bottom:0!important}
+.first-screen>.pf-block-1,.film-hero>.pf-block-1{display:flex;flex-direction:column;flex:1 0 auto}
+.first-screen>.pf-block-1>:last-child,.film-hero>.pf-block-1>:last-child{flex:1 0 auto;align-content:center}
+.first-screen>svg,.film-hero>svg{flex:0 0 auto;margin-top:auto!important;margin-bottom:0!important}
+.film-hero .es-hero{width:100%}
