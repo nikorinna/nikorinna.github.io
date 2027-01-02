@@ -65,7 +65,7 @@
   F.forEach(function (f) {
     on(f, function () {
       F.forEach(function (x) {
-        paint(x, x === f, "#1E1340");
+        paint(x, x === f, "#381337");
       });
       var k = f.dataset.filter,
         v = R.filter(function (r) {
@@ -86,7 +86,7 @@
   H.forEach(function (h, i) {
     on(h, function () {
       S[i] = S[i] ? 0 : 1;
-      paint(h, !!S[i], "#5B2A86");
+      paint(h, !!S[i], "#49306B");
       var n = S[0] + S[1] + S[2];
       q("[data-pen]").forEach(function (p) {
         p.style.display = +p.dataset.pen === n ? "block" : "none";

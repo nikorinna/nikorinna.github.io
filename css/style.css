@@ -4114,3 +4114,47 @@ button:focus-visible {
     max-width: calc(100% - 10px);
   }
 }
+
+/* Nikorinna Creative Studio | Brand system 1.2. Preserve layout and interaction. */
+:root {
+  --nv-plum: #381337; --nv-text: #342445; --nv-violet: #49306B;
+  --nv-sky: #D3E8FA; --nv-lavender: #E5DDF6; --nv-paper: #FAF8F5;
+  --nv-cream: #F7EFE2; --nv-mint: #DDF1E8;
+  --nv-editorial: "Playfair Display", Georgia, serif;
+  --nv-ui: "Nunito Sans", system-ui, sans-serif;
+}
+.pf-page, .pf-card-1 { color: var(--nv-plum); font-family: var(--nv-ui); }
+.pf-display-1 { font-family: var(--nv-ui); font-size: clamp(20px, 2.1vw, 26px); font-weight: 700; line-height: 1.2; color: var(--nv-plum); gap: 10px; }
+.pf-image-1 { width: 44px; height: 44px; object-fit: contain; flex: 0 0 44px; }
+.pf-heading-1, .pf-heading-2 { font-family: var(--nv-editorial); font-weight: 700; color: var(--nv-plum); line-height: 1.12; }
+.pf-heading-1 { font-size: clamp(42px, 6vw, 78px); }
+.pf-heading-2 { font-size: clamp(36px, 4.6vw, 60px); }
+.pf-display-2 { font: 700 24px/1.2 var(--nv-ui); color: var(--nv-plum); }
+.pf-display-3 { font: 700 40px/1.12 var(--nv-editorial); color: var(--nv-plum); }
+.pf-display-4 { font: 700 25px/1.2 var(--nv-ui); color: var(--nv-violet); }
+.pf-text-1,.pf-text-2,.pf-text-3,.pf-text-4 { color: var(--nv-text); }
+.pf-link-1,.pf-link-2,.pf-link-3,.pf-link-4 { color: var(--nv-plum); }
+.pf-button-1,.pf-button-2,.pf-button-8 { background-color: var(--nv-plum); color: #fff; border-color: var(--nv-plum); }
+.studio-hero { background: linear-gradient(125deg,#D3E8FA 0%,#D5E5F8 48%,#E5DDF6 100%); position: relative; }
+.studio-hero .hero-art { width: min(100%,420px); }
+.studio-hero .hero-logo { display: block; width: 100%; height: auto; border-radius: 0; }
+.about-hero { background: linear-gradient(125deg,#F2ECFA,#D6C8ED); }
+.french-hero { background: linear-gradient(125deg,#E4F1FC,#C8E1F7); }
+.visual-hero,.film-hero { background: #F7EFE2; }
+#port-credit,#esmeralda { background-color: var(--nv-cream); }
+#projects .pf-stack-1,#projects .pf-stack-2 { background-color: #D3E8FA; }
+[data-panel="films"] .pf-stack-6, [data-panel="films"] .pf-image-10 { height: auto; min-height: 0; object-fit: contain; }
+[data-panel="films"] .pf-image-10 { width: 100%; max-height: none; }
+[data-panel="films"] .pf-stack-6 img { object-fit: contain !important; }
+@media (max-width: 767px) {
+ .pf-display-1 { font-size: 20px; }
+ .pf-image-1 { width: 38px; height: 38px; flex-basis: 38px; }
+ .studio-hero .hero-art { width: min(75%,300px); margin: 0 auto; }
+ .pf-heading-1 { font-size: clamp(39px, 9vw, 54px); }
+ .pf-heading-2 { font-size: clamp(32px, 8vw, 48px); }
+}
+
+.first-screen .pf-heading-1 { font-size: clamp(42px, min(6vw, 9.5svh), 78px); }
+[data-panel="films"] .pf-image-10 { flex: 0 0 auto !important; }
+.studio-footer-mark { width: min(100%,220px); height: auto; object-fit: contain; }
+@media (max-width: 767px) { .first-screen .pf-heading-1 { font-size: clamp(39px,9vw,54px); } }
